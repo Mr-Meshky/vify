@@ -1,23 +1,23 @@
 {
-  "total": 2037,
-  "alive": 1127,
-  "dead": 910,
+  "total": 1998,
+  "alive": 1083,
+  "dead": 915,
   "byProtocol": {
     "vless": {
-      "total": 860,
-      "alive": 448
+      "total": 844,
+      "alive": 429
     },
     "ss": {
-      "total": 841,
-      "alive": 389
+      "total": 826,
+      "alive": 371
     },
     "vmess": {
-      "total": 299,
-      "alive": 260
+      "total": 292,
+      "alive": 254
     },
     "trojan": {
-      "total": 36,
-      "alive": 29
+      "total": 35,
+      "alive": 28
     },
     "ssvless": {
       "total": 1,
@@ -26,98 +26,98 @@
   },
   "byCountry": {
     "US": {
-      "total": 461,
-      "alive": 416
+      "total": 469,
+      "alive": 424
     },
     "GB": {
-      "total": 175,
-      "alive": 150
+      "total": 172,
+      "alive": 143
     },
     "DE": {
-      "total": 149,
-      "alive": 80
+      "total": 146,
+      "alive": 77
     },
     "UN": {
       "total": 139,
       "alive": 0
     },
     "PL": {
-      "total": 111,
-      "alive": 7
+      "total": 110,
+      "alive": 6
     },
     "NL": {
-      "total": 99,
-      "alive": 53
+      "total": 104,
+      "alive": 56
     },
     "RU": {
-      "total": 93,
-      "alive": 19
+      "total": 91,
+      "alive": 17
     },
     "VN": {
-      "total": 81,
-      "alive": 1
+      "total": 80,
+      "alive": 0
     },
     "CA": {
-      "total": 74,
-      "alive": 68
+      "total": 75,
+      "alive": 70
     },
     "FR": {
-      "total": 72,
-      "alive": 51
+      "total": 66,
+      "alive": 44
     },
     "JP": {
-      "total": 67,
-      "alive": 64
+      "total": 43,
+      "alive": 40
     },
     "SG": {
       "total": 38,
       "alive": 22
     },
     "SC": {
-      "total": 31,
-      "alive": 6
+      "total": 30,
+      "alive": 5
     },
     "CH": {
-      "total": 29,
-      "alive": 25
+      "total": 30,
+      "alive": 26
     },
     "FI": {
-      "total": 24,
-      "alive": 14
+      "total": 26,
+      "alive": 16
+    },
+    "AE": {
+      "total": 23,
+      "alive": 15
     },
     "BR": {
       "total": 23,
       "alive": 8
     },
-    "AE": {
-      "total": 22,
-      "alive": 14
-    },
     "HK": {
-      "total": 22,
-      "alive": 13
+      "total": 19,
+      "alive": 10
     },
     "SE": {
-      "total": 20,
-      "alive": 11
+      "total": 18,
+      "alive": 9
     },
     "IR": {
       "total": 18,
       "alive": 12
     },
-    "IL": {
-      "total": 16,
-      "alive": 6
+    "TR": {
+      "total": 14,
+      "alive": 7
+    },
+    "IT": {
+      "total": 14,
+      "alive": 7
     },
     "UA": {
-      "total": 15,
-      "alive": 6
+      "total": 14,
+      "alive": 5
     },
-    "ES": {
-      "total": 15,
-      "alive": 13
-    },
-    "CY": {
+    "IL": {
       "total": 14,
       "alive": 4
     },
@@ -125,49 +125,41 @@
       "total": 14,
       "alive": 0
     },
-    "TR": {
+    "CY": {
       "total": 13,
-      "alive": 6
+      "alive": 3
     },
     "GR": {
       "total": 12,
       "alive": 1
     },
-    "IT": {
+    "KZ": {
       "total": 11,
-      "alive": 4
+      "alive": 2
     },
     "SA": {
       "total": 11,
       "alive": 0
     },
-    "KR": {
-      "total": 10,
-      "alive": 6
-    },
-    "KZ": {
-      "total": 10,
-      "alive": 1
-    },
-    "MY": {
-      "total": 10,
-      "alive": 3
-    },
     "AU": {
       "total": 10,
       "alive": 3
     },
+    "MY": {
+      "total": 9,
+      "alive": 2
+    },
+    "KR": {
+      "total": 8,
+      "alive": 4
+    },
+    "ES": {
+      "total": 8,
+      "alive": 6
+    },
     "HU": {
       "total": 8,
       "alive": 3
-    },
-    "IE": {
-      "total": 7,
-      "alive": 4
-    },
-    "IN": {
-      "total": 7,
-      "alive": 2
     },
     "EG": {
       "total": 7,
@@ -185,9 +177,13 @@
       "total": 7,
       "alive": 2
     },
-    "CZ": {
-      "total": 5,
-      "alive": 2
+    "IE": {
+      "total": 6,
+      "alive": 3
+    },
+    "IN": {
+      "total": 6,
+      "alive": 1
     },
     "AT": {
       "total": 5,
@@ -197,35 +193,47 @@
       "total": 5,
       "alive": 0
     },
-    "AR": {
-      "total": 5,
+    "CZ": {
+      "total": 4,
       "alive": 2
     },
-    "LV": {
+    "RO": {
       "total": 4,
       "alive": 1
-    },
-    "ZA": {
-      "total": 4,
-      "alive": 4
     },
     "EE": {
       "total": 4,
       "alive": 0
     },
+    "AR": {
+      "total": 4,
+      "alive": 1
+    },
     "BG": {
       "total": 3,
       "alive": 1
+    },
+    "LV": {
+      "total": 3,
+      "alive": 0
+    },
+    "ZA": {
+      "total": 3,
+      "alive": 3
+    },
+    "TH": {
+      "total": 3,
+      "alive": 3
+    },
+    "PT": {
+      "total": 3,
+      "alive": 2
     },
     "KH": {
       "total": 3,
       "alive": 0
     },
     "MX": {
-      "total": 3,
-      "alive": 0
-    },
-    "RO": {
       "total": 3,
       "alive": 0
     },
@@ -237,15 +245,7 @@
       "total": 2,
       "alive": 2
     },
-    "AL": {
-      "total": 2,
-      "alive": 1
-    },
-    "TH": {
-      "total": 2,
-      "alive": 2
-    },
-    "PT": {
+    "DK": {
       "total": 2,
       "alive": 1
     },
@@ -276,6 +276,14 @@
     "UZ": {
       "total": 1,
       "alive": 0
+    },
+    "LU": {
+      "total": 1,
+      "alive": 1
+    },
+    "IQ": {
+      "total": 1,
+      "alive": 1
     },
     "NE": {
       "total": 1,
@@ -313,15 +321,11 @@
       "total": 1,
       "alive": 0
     },
-    "AM": {
+    "AL": {
       "total": 1,
       "alive": 0
     },
-    "LU": {
-      "total": 1,
-      "alive": 1
-    },
-    "DK": {
+    "AM": {
       "total": 1,
       "alive": 0
     }
@@ -329,16 +333,16 @@
   "sources": {
     "https://raw.githubusercontent.com/MrAbolfazlNorouzi/iran-configs/refs/heads/main/configs/working-configs.txt": 5,
     "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/refs/heads/main/mix/sub.html": 258,
-    "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt": 711,
+    "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt": 619,
     "https://raw.githubusercontent.com/parvinxs/Submahsanetxsparvin/refs/heads/main/Sub.mahsa.xsparvin": 1169,
     "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.txt": 200,
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 16,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 15,
     "t.me/s/v2ray_configs_pool": 13,
     "t.me/s/outline_vpn": 172,
     "t.me/s/V2ray_Alpha": 92,
-    "t.me/s/v2rayngvpn": 59,
+    "t.me/s/v2rayngvpn": 65,
     "t.me/s/on_proxy1": 49
   },
   "note": "alive = TCP port reachable from GitHub Actions runner (not guaranteed to work inside Iran)",
-  "generatedAt": "2026-12-17T02:10:11.870Z"
+  "generatedAt": "2026-12-17T09:11:23.863Z"
 }
